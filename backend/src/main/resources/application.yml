@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  ai:
+    model:
+      chat: vertexai
+    vertex:
+      ai:
+        gemini:
+          project-id: **************
+          location: us-central1
+          transport: GRPC
+          chat:
+            options:
+              model: gemini-2.0-flash
+
+cors:
+  allowed-origins: http://localhost:5173
+
+azure:
+  speech:
+    key: ${AZURE_SPEECH_KEY}
+    region: ${AZURE_SPEECH_REGION}
+
+
+logging:
+  level:
+    com.mafialingua: DEBUG
